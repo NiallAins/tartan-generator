@@ -16,6 +16,7 @@ input {
     position: fixed;
     inset: 40% 50%;
     z-index: 10;
+    font-size: 16px;
     transform: translate(-50%, -50%);
     width: 350px;
     max-width: 90%;
